@@ -1,0 +1,18 @@
+# Core
+numpy
+pandas
+scipy
+networkx
+matplotlib
+seaborn
+
+# ML
+scikit-learn
+
+# Visualization
+plotly
+kaleido           # for plotly static image export
+palettable        # only for RdBu colormap in z-score heatmap
+cairosvg          # for SVG -> PNG conversion in icon overlays
+pygraphviz        # needs system graphviz installed
+git+https://github.com/malcolmvr/backbone_network.git        # module providing disparity_filter functions
